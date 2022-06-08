@@ -69,6 +69,9 @@ models, architecture, etc.
               attributes of the data model and synthesizes the CSS
               selectors by having you click on the right elements on
               the page
+            * User has option to submit custom data model as a
+              contribution. This will use GitHub OAuth to submit a
+              pull request on their behalf.
     * UI implementation: you manually activate the extension by
       clicking on it when you are on the site of a supported webcomic,
       and it restyles the page dynamically
