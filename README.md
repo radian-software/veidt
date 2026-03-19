@@ -1,5 +1,7 @@
 # Veidt
 
+(Unfinished project.)
+
 Veidt is an open-source webcomic reader. It allows you to read your
 favorite free or paid webcomics with a uniform interface. Veidt is
 implemented as a browser extension, so you are still visiting the
